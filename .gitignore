@@ -59,3 +59,15 @@ Thumbs.db
 
 # Testing
 junit.xml
+# Python / Flask
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+instance/
