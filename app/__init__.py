@@ -11,6 +11,8 @@ def create_app():
     db.init_app(app)
     migrate.init_app(app, db)
 
+    from app import models
+
     from app.main.routes import main
     from app.auth.routes import auth
     from app.admin.routes import admin
